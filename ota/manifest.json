@@ -1,8 +1,8 @@
 {
-  "version": "v20.5.4",
+  "version": "20.5.5",
   "patch_file": "patch_latest.zip",
-  "sha256": "e662b0418c7168f2d822c42774d99b6d7c6c0ada9e2c8036ecb47b5863ecd583",
-  "size_kb": 406,
+  "sha256": "8b0bc1d47020269dbbc79104908e27cf11205441031027e49e738394ffa506a4",
+  "size_kb": 407,
   "notes": "ga ada",
-  "released_at": "2026-12-25T05:39:31Z"
+  "released_at": "2026-12-25T23:41:23Z"
 }
