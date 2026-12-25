@@ -1,8 +1,8 @@
 {
-  "version": "20.5.3",
+  "version": "v20.5.3",
   "patch_file": "patch_latest.zip",
   "sha256": "8451f9951e04f51c090be14ffe155da97f06385b5d457b1b3bf03e590a674330",
   "size_kb": 405,
-  "notes": "update besar",
-  "released_at": "2026-12-25T00:48:17Z"
+  "notes": "semua perbaikan skrip, login, mabar 3D, scroll 7 menu, dan aset militer langsung aktif via UPDATE; khusus izin mikrofon di project.godot & export_presets.cfg ikut aktif penuh pada build APK berikutnya",
+  "released_at": "2026-12-25T00:50:14Z"
 }
