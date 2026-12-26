@@ -1,8 +1,8 @@
 {
-  "version": "20.5.5",
+  "version": "20.5.7",
   "patch_file": "patch_latest.zip",
-  "sha256": "8b0bc1d47020269dbbc79104908e27cf11205441031027e49e738394ffa506a4",
-  "size_kb": 407,
-  "notes": "ga ada",
-  "released_at": "2026-12-25T23:41:23Z"
+  "sha256": "133c31402cf78685b5447f7bcd6dad1aab19aaeb1904b0e362a5eee77965c34e",
+  "size_kb": 420,
+  "notes": "APAYA",
+  "released_at": "2026-12-26T06:38:20Z"
 }
