@@ -1,8 +1,8 @@
 {
-  "version": "2P.5.9",
+  "version": "v20.5.23",
   "patch_file": "patch_latest.zip",
-  "sha256": "d691b17115aa6c5f750c85b41f7824a907f3fc95374c254a3afc35b4f9d3b8f6",
+  "sha256": "f68721355eee5770b0728333c7f87a92f883f1bd0b7775bfe073dccb4c57eab6",
   "size_kb": 574,
   "notes": "Perbaikan & peningkatan Kinethos",
-  "released_at": "2026-12-26T10:47:44Z"
+  "released_at": "2026-12-26T11:24:19Z"
 }
