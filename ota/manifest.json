@@ -1,8 +1,8 @@
 {
-  "version": "v20.5.34",
+  "version": "v20.5.37",
   "patch_file": "patch_latest.zip",
-  "sha256": "0a5e08cdff843a34d6a6c9a7f5f390d3ae41178854d0cebff8f1173b2f85a906",
-  "size_kb": 8092,
-  "notes": "Perbaikan & peningkatan Kinethos (v20.5.34)",
-  "released_at": "2026-12-28T04:20:44Z"
+  "sha256": "f2c4edaeff524ad82c3e7b8c82ec483c0f7ab3b3a52f178d8e39ae14bddd3ad4",
+  "size_kb": 8100,
+  "notes": "Perbaikan & peningkatan Kinethos (v20.5.37)",
+  "released_at": "2026-12-29T14:23:27Z"
 }
